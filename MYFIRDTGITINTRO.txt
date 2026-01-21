@@ -11,3 +11,5 @@ or push an existing repository from the command line
 git remote add origin https://github.com/AbdurRafay2000/MyGitintro.git
 git branch -M main
 git push -u origin main
+
+This is all set with git
